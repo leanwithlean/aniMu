@@ -4,6 +4,6 @@ Uses muOS's built in mpv for anime playback
 external files include the ani-cli port file, fzf menu and .gptk input file for playback
 resolution set to 1080p automatically, flags can be changed in .sh file
 
-# Features
+# Features 
 Auto updater built into the menu
 resolution changer
