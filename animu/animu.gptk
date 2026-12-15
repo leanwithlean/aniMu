@@ -1,0 +1,21 @@
+[controls]
+overlay = clear
+
+up = up
+down = down
+left = left
+right = right
+
+a = enter
+b = esc
+x = space
+y = backspace
+
+l1 = pageup
+r1 = pagedown
+l2 = left
+r2 = right
+
+start = enter
+back = esc
+guide = esc
